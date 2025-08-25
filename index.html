@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix-Style Movie Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>🎬 Movie Explorer</h1>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search movies..." />
+      <button id="search-btn">🔍</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Top Picks -->
+    <section class="row">
+      <h2>Top Picks 🔥</h2>
+      <div class="carousel-container">
+        <button class="arrow left">⬅</button>
+        <div class="movies-list" id="top-picks"></div>
+        <button class="arrow right">➡</button>
+      </div>
+    </section>
+
+    <!-- Continue Watching -->
+    <section class="row">
+      <h2>Continue Watching 🍿</h2>
+      <div class="carousel-container">
+        <button class="arrow left">⬅</button>
+        <div class="movies-list" id="continue-list"></div>
+        <button class="arrow right">➡</button>
+      </div>
+    </section>
+
+    <!-- Watched -->
+    <section class="row">
+      <h2>Watched ✅</h2>
+      <div class="carousel-container">
+        <button class="arrow left">⬅</button>
+        <div class="movies-list" id="watched-list"></div>
+        <button class="arrow right">➡</button>
+      </div>
+    </section>
+
+    <!-- Search Results -->
+    <section class="row">
+      <h2>Search Results</h2>
+      <div class="carousel-container">
+        <button class="arrow left">⬅</button>
+        <div class="movies-list" id="movies"></div>
+        <button class="arrow right">➡</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="movie-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-modal">&times;</span>
+      <div class="modal-body">
+        <img id="modal-poster" src="" alt="Poster" />
+        <div class="modal-info">
+          <h2 id="modal-title"></h2>
+          <p><strong>Year:</strong> <span id="modal-year"></span></p>
+          <p><strong>⭐ Rating:</strong> <span id="modal-rating"></span></p>
+          <p id="modal-plot"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
